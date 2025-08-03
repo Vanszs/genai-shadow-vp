@@ -1,0 +1,20 @@
+**Job Summary: Vibe Coder-in-Residence (GenAI Tech EA) at Analog Devices**  
+
+**Responsibilities:**  
+- Shadow the VP of Edge AI, identify inefficiencies, and automate workflows using GenAI.  
+- Develop AI agents (e.g., agenda generators, decision-trackers) and integrate them with enterprise tools (Teams, Confluence).  
+- Build a digital twin of the VP, fine-tuning LLMs to draft emails, briefs, and articles.  
+- Evangelize progress via blogs, demos, and open-source contributions.  
+
+**Deliverables & Milestones:**  
+- **Day 1-30:** Ship ≥5 AI agents.  
+- **Day 31-60:** Reduce VP’s workload by 25% via agent chaining; build a "tech radar" microsite.  
+- **Day 61-90:** Open-source best agents; secure media features.  
+- **Month 4-6:** Launch VP’s AI digital twin (≥70% Turing test success).  
+
+**How to Apply:**  
+Submit a GitHub repo with a working agent that summarizes this job, drafts an intro email in the VP’s voice, and includes a README. Fast, high-quality submissions win interviews.  
+
+**Location:** Remote (aligned with CA time zone). **Salary:** $144K–$216K + benefits.  
+
+[**Apply via GitHub submission**—no résumé required.]

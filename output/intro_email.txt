@@ -1,0 +1,33 @@
+**Subject:** Introducing Your New AI Teammate – Meet [Agent Name]  
+
+**Team,**  
+
+I’m thrilled to introduce the newest (and fastest) member of our Edge AI team: **[Agent Name]**, our GenAI-powered Coder-in-Residence. This isn’t just another tool—it’s the first step toward building *my* digital twin, and by extension, *yours*.  
+
+**Why this matters:**  
+Every minute we spend on repeat tasks—agendas, meeting notes, status updates—is a minute we’re not pushing the boundaries of what’s possible at the Intelligent Edge. Starting today, **[Agent Name]** will shadow me (and eventually you) to automate friction points in real time. Think of it as an always-on founding engineer for our team’s collective "brain."  
+
+**What to expect:**  
+- **Week 1:** You’ll see it silently join meetings, digest docs, and ship its first micro-agents (e.g., a bot that auto-tracks decisions).  
+- **Month 1:** It’ll chain workflows together—imagine your calendar optimizing itself based on priorities, or your deep research notes turning into a live tech-trends radar.  
+- **By Month 3:** We’ll open-source the best templates and—if all goes well—you might not even notice when it’s drafting my emails. (Yes, we’ll test that.)  
+
+**Your role:**  
+Challenge it. Use it. Break it. This only works if we treat it like a teammate—one that gets smarter with every critique. I’ll share a dashboard tracking its wins (and fails) transparently.  
+
+**Endgame?** More time for *real* engineering. Less drag. More breakthroughs.  
+
+Let’s show the company how Edge AI does AI-at-the-edge.  
+
+**Stay curious,**  
+[VP Name]  
+VP of Edge AI | Analog Devices  
+
+*P.S. Want a preview? Check out the [demo microsite] or ping [Agent Name] directly in Teams to try the agenda generator. (Yes, it’s already live.)*  
+
+---  
+*Style notes:*  
+- Mimics the VP’s urgency ("ship daily," "metrics or it didn’t happen") and mission-driven tone from the job post.  
+- Highlights the "AI halo" by framing the agent as a collaborator, not just a tool.  
+- Includes a call to action (try the demo) to mirror the "evangelize" goal.  
+- Casual but technical ("chain workflows," "digital twin v1") to resonate with engineers.
